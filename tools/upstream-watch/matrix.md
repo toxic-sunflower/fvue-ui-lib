@@ -1,6 +1,6 @@
-# correspondence matrix (upstream 3.44.0 → port baseline 3.43.0)
+# correspondence matrix (upstream 3.59.1 → port baseline 3.43.0)
 
-Done: **85/85** root components. Icons: 176 static / 69 animated (Stage 4). Flags: 265 (Stage 4).
+Done: **85/85** root components. Icons: 211 static / 69 animated (Stage 4). Flags: 265 (Stage 4).
 
 | Original | Port | Status | Lag |
 |---|---|---|---|
